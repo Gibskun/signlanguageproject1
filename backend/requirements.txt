@@ -1,0 +1,34 @@
+# FastAPI Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+websockets==12.0
+
+# AI/ML Core
+torch>=2.6.0
+torchvision>=0.21.0
+ultralytics>=8.3.0  # YOLOv8
+onnxruntime>=1.20.0  # Optional: untuk ONNX inference
+
+# Computer Vision
+opencv-python>=4.10.0
+opencv-contrib-python>=4.10.0
+numpy>=2.0.0  # Use latest with pre-built wheels
+Pillow>=10.4.0
+
+# Data Processing
+pandas>=2.2.0
+
+# Async & Utilities
+python-dotenv>=1.0.0
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+
+# Monitoring & Logging
+loguru>=0.7.2
+
+# Development
+pytest>=8.0.0
+pytest-asyncio>=0.24.0
+black>=24.0.0
+flake8>=7.0.0

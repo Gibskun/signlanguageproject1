@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+.env.local
+
+# Model Weights (large files)
+backend/models/weights/*.pt
+backend/models/weights/*.pth
+backend/models/weights/*.onnx
+backend/models/weights/dataset_*/
+backend/models/weights/yolo_training/
+backend/models/weights/classifier_training/
+
+# Dataset (dapat dikecualikan dari git)
+dataset/
+data/
+
+# Roboflow BISINDOv2 dataset export
+BISINDOv2-1/
+
+# Training outputs
+runs/
+
+# Frontend Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/.env*
+frontend/.vercel/
+
+# Python venv (root)
+.venv/
+
+# Temporary files
+*.tmp
+temp/
+
+# OS
+.DS_Store
+Thumbs.db

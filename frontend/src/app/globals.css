@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--bg-start: #e8f1ff;
+	--bg-end: #f5f8ff;
+	--card: rgba(255, 255, 255, 0.78);
+	--stroke: rgba(255, 255, 255, 0.35);
+	--shadow: 0 20px 80px rgba(15, 23, 42, 0.12);
+}
+
+body {
+	background: radial-gradient(circle at 20% 20%, #e0edff, transparent 35%),
+							radial-gradient(circle at 80% 0%, #d6f4ff, transparent 30%),
+							linear-gradient(135deg, var(--bg-start), var(--bg-end));
+	min-height: 100vh;
+}
+
+.glass-card {
+	background: var(--card);
+	backdrop-filter: blur(12px);
+	border: 1px solid var(--stroke);
+	box-shadow: var(--shadow);
+}
+
+.accent-pill {
+	@apply px-3 py-1 rounded-full text-xs font-semibold inline-flex items-center gap-2;
+	background: linear-gradient(120deg, #0ea5e9, #10b981);
+	color: white;
+}
+
+.pill-muted {
+	@apply px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-700;
+}
